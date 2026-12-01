@@ -4,7 +4,7 @@ RetinaDesk 在 Mac 的已登录桌面中创建一台名为 **RetinaDesk** 的虚
 
 ## 在其他 Mac 上安装
 
-在**被控 Mac** 上下载并完整解压安装包，双击文件夹里的 `Install.command`。安装包适用于 macOS 14 或更新版本，支持 Apple 芯片和 Intel 处理器。[下载 RetinaDesk-4K-Mac.zip](https://github.com/d100000/RetinaDesk/releases/latest/download/RetinaDesk-4K-Mac.zip) · [Google Drive 备用下载](https://drive.google.com/file/d/1JbgFV6tT9hU6g0fKRB5f5x1YuKl5ivF_/view)
+在**被控 Mac** 上下载并完整解压安装包，双击文件夹里的 `Install.command`。安装包适用于 macOS 14 或更新版本，支持 Apple 芯片和 Intel 处理器。[下载 RetinaDesk-4K-Mac.zip](https://github.com/d100000/RetinaDesk/raw/refs/heads/downloads/RetinaDesk-4K-Mac.zip) · [Google Drive 备用下载](https://drive.google.com/file/d/1JbgFV6tT9hU6g0fKRB5f5x1YuKl5ivF_/view)
 
 首次安装默认启用 **4K HiDPI**。打开被控 Mac 的 RetinaDesk 菜单，看到「桌面 1920 × 1080，渲染 3840 × 2160」即表示设置成功。更多操作见包内的「使用说明.txt」。
 
