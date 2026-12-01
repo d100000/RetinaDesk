@@ -1,12 +1,18 @@
 # RetinaDesk
 
-RetinaDesk 在 Mac 的已登录桌面中创建一台名为 **RetinaDesk** 的虚拟显示器。它适合通过屏幕共享使用没有连接实体显示器的 Mac mini。点菜单栏的显示器图标即可切换分辨率。
+RetinaDesk 让没接显示器的 Mac mini 和其他 Mac 也能通过网易 UU 远程或屏幕共享提供 **2K / 4K HiDPI** 桌面。登录被控 Mac 后，点菜单栏的显示器图标即可切换分辨率。
 
 ## 在其他 Mac 上安装
 
-在**被控 Mac** 上下载并完整解压安装包，双击文件夹里的 `Install.command`。安装包适用于 macOS 14 或更新版本，支持 Apple 芯片和 Intel 处理器。[下载 RetinaDesk-4K-Mac.zip](https://github.com/d100000/RetinaDesk/raw/refs/heads/downloads/RetinaDesk-4K-Mac.zip) · [Google Drive 备用下载](https://drive.google.com/file/d/1JbgFV6tT9hU6g0fKRB5f5x1YuKl5ivF_/view)
+**系统要求**为 macOS 14 或更高版本，支持 Apple 芯片和 Intel 处理器。安装包已包含编译好的应用。
 
-首次安装默认启用 **4K HiDPI**。打开被控 Mac 的 RetinaDesk 菜单，看到「桌面 1920 × 1080，渲染 3840 × 2160」即表示设置成功。更多操作见包内的「使用说明.txt」。
+1. 在**被控 Mac** 上下载并双击打开 [Mac 安装盘（DMG）](https://github.com/d100000/RetinaDesk/raw/refs/heads/downloads/RetinaDesk-1.2-Mac.dmg)。
+2. 在打开的安装盘里双击 `Install.command`。安装完成后即可推出安装盘。
+3. 在控制端的 UU 远程窗口里选择 **RetinaDesk** 显示器，在「画质」中选择可用的 4K 档位。
+
+也可以下载 ZIP，完整解压后双击里面的 `Install.command`。[ZIP 安装包](https://github.com/d100000/RetinaDesk/raw/refs/heads/downloads/RetinaDesk-4K-Mac.zip) · [Google Drive 备用 ZIP](https://drive.google.com/file/d/1JbgFV6tT9hU6g0fKRB5f5x1YuKl5ivF_/view) · [v1.2 发布说明与校验值](RELEASES.md)
+
+首次安装默认启用 **4K HiDPI**。打开被控 Mac 的 RetinaDesk 菜单，看到「桌面 1920 × 1080，渲染 3840 × 2160」即表示设置成功。应用采用本地签名，尚未经过 Apple 公证。首次打开若收到系统提示，可参阅 [Apple 关于打开应用的说明](https://support.apple.com/zh-cn/102445)。
 
 ## 用另一台 Mac 通过网易 UU 远程连接
 
@@ -49,6 +55,7 @@ HiDPI 为每个桌面点渲染 2 × 2 个像素。远程画面的传输分辨率
 ```sh
 ./build.command                # 编译并进行本地签名
 ./package.command              # 生成便于传给其他 Mac 的 ZIP
+./package-dmg.command          # 将已打包的 ZIP 制作成 Mac 安装盘
 ./verify.command               # 列出当前图形会话的在线显示器
 ./verify.command --status      # 检查正式虚拟屏、实际尺寸和活动状态
 ./verify.command --status 4k   # 核对 1920 × 1080 点和 3840 × 2160 像素；2k 检查另一档
